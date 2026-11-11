@@ -1,0 +1,659 @@
+encoding,configuration,error_profile,recovery_threshold_pct,max_error_rate_at_threshold,recovery_at_frontier_pct,dna_cost_nt_per_bit,successful_runs,total_runs
+church,add_redundancy=False_rs_num=0,Balanced,100,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=0,Deletion,100,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=0,Ins + Del,100,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=0,Insertion,100,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=0,Sub + Del,100,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=0,Sub + Ins,100,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=0,Substitution,100,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=1,Balanced,100,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=1,Deletion,100,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=1,Ins + Del,100,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=1,Insertion,100,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=1,Sub + Del,100,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=1,Sub + Ins,100,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=1,Substitution,100,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=2,Balanced,100,0.0,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=2,Deletion,100,0.0,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=2,Ins + Del,100,0.0,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=2,Insertion,100,0.0,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=2,Sub + Del,100,0.0,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=2,Sub + Ins,100,0.0,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=2,Substitution,100,0.0001,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=3,Balanced,100,0.0,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=3,Deletion,100,0.0,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=3,Ins + Del,100,0.0,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=3,Insertion,100,0.0,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=3,Sub + Del,100,0.0,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=3,Sub + Ins,100,0.0,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=3,Substitution,100,0.0002,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=4,Balanced,100,0.0,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=4,Deletion,100,0.0,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=4,Ins + Del,100,0.0,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=4,Insertion,100,0.0,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=4,Sub + Del,100,0.0,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=4,Sub + Ins,100,0.0,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=4,Substitution,100,0.0006,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=5,Balanced,100,0.0,100.0,1.3208269525267995,100,100
+church,add_redundancy=False_rs_num=5,Deletion,100,0.0,100.0,1.3208269525267995,100,100
+church,add_redundancy=False_rs_num=5,Ins + Del,100,0.0,100.0,1.3208269525267995,100,100
+church,add_redundancy=False_rs_num=5,Insertion,100,0.0,100.0,1.3208269525267995,100,100
+church,add_redundancy=False_rs_num=5,Sub + Del,100,0.0,100.0,1.3208269525267995,100,100
+church,add_redundancy=False_rs_num=5,Sub + Ins,100,0.0,100.0,1.3208269525267995,100,100
+church,add_redundancy=False_rs_num=5,Substitution,100,0.0007,100.0,1.3208269525267995,100,100
+church,add_redundancy=True_rs_num=0,Balanced,100,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=0,Deletion,100,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=0,Ins + Del,100,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=0,Insertion,100,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=0,Sub + Del,100,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=0,Sub + Ins,100,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=0,Substitution,100,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=1,Balanced,100,0.0,100.0,1.6271056661562022,100,100
+church,add_redundancy=True_rs_num=1,Deletion,100,0.0,100.0,1.6271056661562022,100,100
+church,add_redundancy=True_rs_num=1,Ins + Del,100,0.0,100.0,1.6271056661562022,100,100
+church,add_redundancy=True_rs_num=1,Insertion,100,0.0,100.0,1.6271056661562022,100,100
+church,add_redundancy=True_rs_num=1,Sub + Del,100,0.0,100.0,1.6271056661562022,100,100
+church,add_redundancy=True_rs_num=1,Sub + Ins,100,0.0,100.0,1.6271056661562022,100,100
+church,add_redundancy=True_rs_num=1,Substitution,100,0.0,100.0,1.6271056661562022,100,100
+church,add_redundancy=True_rs_num=2,Balanced,100,0.0,100.0,1.7228177641653906,100,100
+church,add_redundancy=True_rs_num=2,Deletion,100,0.0,100.0,1.7228177641653906,100,100
+church,add_redundancy=True_rs_num=2,Ins + Del,100,0.0,100.0,1.7228177641653906,100,100
+church,add_redundancy=True_rs_num=2,Insertion,100,0.0,100.0,1.7228177641653906,100,100
+church,add_redundancy=True_rs_num=2,Sub + Del,100,0.0,100.0,1.7228177641653906,100,100
+church,add_redundancy=True_rs_num=2,Sub + Ins,100,0.0001,100.0,1.7228177641653906,100,100
+church,add_redundancy=True_rs_num=2,Substitution,100,0.0004,100.0,1.7228177641653906,100,100
+church,add_redundancy=True_rs_num=3,Balanced,100,0.0,100.0,1.7802450229709037,100,100
+church,add_redundancy=True_rs_num=3,Deletion,100,0.0,100.0,1.7802450229709037,100,100
+church,add_redundancy=True_rs_num=3,Ins + Del,100,0.0,100.0,1.7802450229709037,100,100
+church,add_redundancy=True_rs_num=3,Insertion,100,0.0,100.0,1.7802450229709037,100,100
+church,add_redundancy=True_rs_num=3,Sub + Del,100,0.0001,100.0,1.7802450229709037,100,100
+church,add_redundancy=True_rs_num=3,Sub + Ins,100,0.0,100.0,1.7802450229709037,100,100
+church,add_redundancy=True_rs_num=3,Substitution,100,0.0007,100.0,1.7802450229709037,100,100
+church,add_redundancy=True_rs_num=4,Balanced,100,0.0,100.0,1.856814701378254,100,100
+church,add_redundancy=True_rs_num=4,Deletion,100,0.0,100.0,1.856814701378254,100,100
+church,add_redundancy=True_rs_num=4,Ins + Del,100,0.0,100.0,1.856814701378254,100,100
+church,add_redundancy=True_rs_num=4,Insertion,100,0.0,100.0,1.856814701378254,100,100
+church,add_redundancy=True_rs_num=4,Sub + Del,100,0.0001,100.0,1.856814701378254,100,100
+church,add_redundancy=True_rs_num=4,Sub + Ins,100,0.0,100.0,1.856814701378254,100,100
+church,add_redundancy=True_rs_num=4,Substitution,100,0.002,100.0,1.856814701378254,100,100
+church,add_redundancy=True_rs_num=5,Balanced,100,0.0,100.0,1.97166921898928,100,100
+church,add_redundancy=True_rs_num=5,Deletion,100,0.0,100.0,1.97166921898928,100,100
+church,add_redundancy=True_rs_num=5,Ins + Del,100,0.0,100.0,1.97166921898928,100,100
+church,add_redundancy=True_rs_num=5,Insertion,100,0.0,100.0,1.97166921898928,100,100
+church,add_redundancy=True_rs_num=5,Sub + Del,100,0.0,100.0,1.97166921898928,100,100
+church,add_redundancy=True_rs_num=5,Sub + Ins,100,0.0,100.0,1.97166921898928,100,100
+church,add_redundancy=True_rs_num=5,Substitution,100,0.003,100.0,1.97166921898928,100,100
+gcplus,gcplus_c1=1,Balanced,100,0.0,100.0,0.7115237366003063,100,100
+gcplus,gcplus_c1=1,Deletion,100,0.0,100.0,0.7115237366003063,100,100
+gcplus,gcplus_c1=1,Ins + Del,100,0.0,100.0,0.7115237366003063,100,100
+gcplus,gcplus_c1=1,Insertion,100,0.0,100.0,0.7115237366003063,100,100
+gcplus,gcplus_c1=1,Sub + Del,100,0.0,100.0,0.7115237366003063,100,100
+gcplus,gcplus_c1=1,Sub + Ins,100,0.0,100.0,0.7115237366003063,100,100
+gcplus,gcplus_c1=1,Substitution,100,0.0,100.0,0.7115237366003063,100,100
+gcplus,gcplus_c1=2,Balanced,100,0.0002,100.0,0.7356431852986217,100,100
+gcplus,gcplus_c1=2,Deletion,100,0.0,100.0,0.7356431852986217,100,100
+gcplus,gcplus_c1=2,Ins + Del,100,0.0002,100.0,0.7356431852986217,100,100
+gcplus,gcplus_c1=2,Insertion,100,0.0002,100.0,0.7356431852986217,100,100
+gcplus,gcplus_c1=2,Sub + Del,100,0.0001,100.0,0.7356431852986217,100,100
+gcplus,gcplus_c1=2,Sub + Ins,100,0.0002,100.0,0.7356431852986217,100,100
+gcplus,gcplus_c1=2,Substitution,100,0.0001,100.0,0.7356431852986217,100,100
+gcplus,gcplus_c1=3,Balanced,100,0.0005,100.0,0.7597626339969372,100,100
+gcplus,gcplus_c1=3,Deletion,100,0.0007,100.0,0.7597626339969372,100,100
+gcplus,gcplus_c1=3,Ins + Del,100,0.0006,100.0,0.7597626339969372,100,100
+gcplus,gcplus_c1=3,Insertion,100,0.0006,100.0,0.7597626339969372,100,100
+gcplus,gcplus_c1=3,Sub + Del,100,0.0006,100.0,0.7597626339969372,100,100
+gcplus,gcplus_c1=3,Sub + Ins,100,0.0004,100.0,0.7597626339969372,100,100
+gcplus,gcplus_c1=3,Substitution,100,0.0001,100.0,0.7597626339969372,100,100
+gcplus,gcplus_c1=4,Balanced,100,0.001,100.0,0.7838820826952527,100,100
+gcplus,gcplus_c1=4,Deletion,100,0.0006,100.0,0.7838820826952527,100,100
+gcplus,gcplus_c1=4,Ins + Del,100,0.0006,100.0,0.7838820826952527,100,100
+gcplus,gcplus_c1=4,Insertion,100,0.001,100.0,0.7838820826952527,100,100
+gcplus,gcplus_c1=4,Sub + Del,100,0.0007,100.0,0.7838820826952527,100,100
+gcplus,gcplus_c1=4,Sub + Ins,100,0.0007,100.0,0.7838820826952527,100,100
+gcplus,gcplus_c1=4,Substitution,100,0.001,100.0,0.7838820826952527,100,100
+gcplus,gcplus_c1=5,Balanced,100,0.001,100.0,0.8080015313935681,100,100
+gcplus,gcplus_c1=5,Deletion,100,0.0008,100.0,0.8080015313935681,100,100
+gcplus,gcplus_c1=5,Ins + Del,100,0.0009,100.0,0.8080015313935681,100,100
+gcplus,gcplus_c1=5,Insertion,100,0.0008,100.0,0.8080015313935681,100,100
+gcplus,gcplus_c1=5,Sub + Del,100,0.0009,100.0,0.8080015313935681,100,100
+gcplus,gcplus_c1=5,Sub + Ins,100,0.001,100.0,0.8080015313935681,100,100
+gcplus,gcplus_c1=5,Substitution,100,0.001,100.0,0.8080015313935681,100,100
+goldman,mean=1,Balanced,100,0.0,100.0,2.5266079632465543,100,100
+goldman,mean=1,Deletion,100,0.0,100.0,2.5266079632465543,100,100
+goldman,mean=1,Ins + Del,100,0.0,100.0,2.5266079632465543,100,100
+goldman,mean=1,Insertion,100,0.0,100.0,2.5266079632465543,100,100
+goldman,mean=1,Sub + Del,100,0.0,100.0,2.5266079632465543,100,100
+goldman,mean=1,Sub + Ins,100,0.0,100.0,2.5266079632465543,100,100
+goldman,mean=1,Substitution,100,0.0,100.0,2.5266079632465543,100,100
+hedges,hedges_coderate=1,Balanced,100,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=1,Deletion,100,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=1,Ins + Del,100,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=1,Insertion,100,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=1,Sub + Del,100,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=1,Sub + Ins,100,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=1,Substitution,100,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=2,Balanced,100,0.03,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=2,Deletion,100,0.03,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=2,Ins + Del,100,0.03,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=2,Insertion,100,0.04,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=2,Sub + Del,100,0.03,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=2,Sub + Ins,100,0.03,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=2,Substitution,100,0.03,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=3,Balanced,100,0.06,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=3,Deletion,100,0.05,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=3,Ins + Del,100,0.06,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=3,Insertion,100,0.06,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=3,Sub + Del,100,0.05,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=3,Sub + Ins,100,0.06,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=3,Substitution,100,0.06,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Balanced,100,0.1,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Deletion,100,0.09,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Ins + Del,100,0.1,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Insertion,100,0.1,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Sub + Del,100,0.1,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Sub + Ins,100,0.1,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Substitution,100,0.1,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=5,Balanced,100,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=5,Deletion,100,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=5,Ins + Del,100,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=5,Insertion,100,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=5,Sub + Del,100,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=5,Sub + Ins,100,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=5,Substitution,100,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=6,Balanced,100,0.1,100.0,14.643950995405818,100,100
+hedges,hedges_coderate=6,Deletion,100,0.1,100.0,14.643950995405818,100,100
+hedges,hedges_coderate=6,Ins + Del,100,0.2,100.0,14.643950995405818,100,100
+hedges,hedges_coderate=6,Insertion,100,0.2,100.0,14.643950995405818,100,100
+hedges,hedges_coderate=6,Sub + Del,100,0.1,100.0,14.643950995405818,100,100
+hedges,hedges_coderate=6,Sub + Ins,100,0.1,100.0,14.643950995405818,100,100
+hedges,hedges_coderate=6,Substitution,100,0.1,100.0,14.643950995405818,100,100
+max_density,reed_solo_percentage=0.5,Balanced,100,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.5,Deletion,100,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.5,Ins + Del,100,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.5,Insertion,100,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.5,Sub + Del,100,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.5,Sub + Ins,100,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.5,Substitution,100,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.6,Balanced,100,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.6,Deletion,100,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.6,Ins + Del,100,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.6,Insertion,100,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.6,Sub + Del,100,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.6,Sub + Ins,100,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.6,Substitution,100,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.7,Balanced,100,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.7,Deletion,100,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.7,Ins + Del,100,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.7,Insertion,100,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.7,Sub + Del,100,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.7,Sub + Ins,100,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.7,Substitution,100,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.8,Balanced,100,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.8,Deletion,100,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.8,Ins + Del,100,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.8,Insertion,100,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.8,Sub + Del,100,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.8,Sub + Ins,100,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.8,Substitution,100,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.9,Balanced,100,0.0,100.0,0.6125574272588055,100,100
+max_density,reed_solo_percentage=0.9,Deletion,100,0.0,100.0,0.6125574272588055,100,100
+max_density,reed_solo_percentage=0.9,Ins + Del,100,0.0,100.0,0.6125574272588055,100,100
+max_density,reed_solo_percentage=0.9,Insertion,100,0.0,100.0,0.6125574272588055,100,100
+max_density,reed_solo_percentage=0.9,Sub + Del,100,0.0,100.0,0.6125574272588055,100,100
+max_density,reed_solo_percentage=0.9,Sub + Ins,100,0.0,100.0,0.6125574272588055,100,100
+max_density,reed_solo_percentage=0.9,Substitution,100,0.0,100.0,0.6125574272588055,100,100
+no_homopolymer,reed_solo_percentage=0.5,Balanced,100,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.5,Deletion,100,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.5,Ins + Del,100,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.5,Insertion,100,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.5,Sub + Del,100,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.5,Sub + Ins,100,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.5,Substitution,100,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.6,Balanced,100,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.6,Deletion,100,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.6,Ins + Del,100,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.6,Insertion,100,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.6,Sub + Del,100,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.6,Sub + Ins,100,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.6,Substitution,100,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.7,Balanced,100,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.7,Deletion,100,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.7,Ins + Del,100,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.7,Insertion,100,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.7,Sub + Del,100,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.7,Sub + Ins,100,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.7,Substitution,100,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.8,Balanced,100,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.8,Deletion,100,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.8,Ins + Del,100,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.8,Insertion,100,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.8,Sub + Del,100,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.8,Sub + Ins,100,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.8,Substitution,100,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.9,Balanced,100,0.0,100.0,1.2059724349157734,100,100
+no_homopolymer,reed_solo_percentage=0.9,Deletion,100,0.0,100.0,1.2059724349157734,100,100
+no_homopolymer,reed_solo_percentage=0.9,Ins + Del,100,0.0,100.0,1.2059724349157734,100,100
+no_homopolymer,reed_solo_percentage=0.9,Insertion,100,0.0,100.0,1.2059724349157734,100,100
+no_homopolymer,reed_solo_percentage=0.9,Sub + Del,100,0.0,100.0,1.2059724349157734,100,100
+no_homopolymer,reed_solo_percentage=0.9,Sub + Ins,100,0.0,100.0,1.2059724349157734,100,100
+no_homopolymer,reed_solo_percentage=0.9,Substitution,100,0.0,100.0,1.2059724349157734,100,100
+wukong,add_redundancy=False_rs_num=0,Balanced,100,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=0,Deletion,100,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=0,Ins + Del,100,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=0,Insertion,100,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=0,Sub + Del,100,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=0,Sub + Ins,100,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=0,Substitution,100,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=1,Balanced,100,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=1,Deletion,100,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=1,Ins + Del,100,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=1,Insertion,100,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=1,Sub + Del,100,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=1,Sub + Ins,100,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=1,Substitution,100,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=2,Balanced,100,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=2,Deletion,100,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=2,Ins + Del,100,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=2,Insertion,100,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=2,Sub + Del,100,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=2,Sub + Ins,100,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=2,Substitution,100,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=3,Balanced,100,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=3,Deletion,100,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=3,Ins + Del,100,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=3,Insertion,100,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=3,Sub + Del,100,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=3,Sub + Ins,100,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=3,Substitution,100,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=4,Balanced,100,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=4,Deletion,100,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=4,Ins + Del,100,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=4,Insertion,100,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=4,Sub + Del,100,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=4,Sub + Ins,100,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=4,Substitution,100,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=5,Balanced,100,0.0,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=False_rs_num=5,Deletion,100,0.0,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=False_rs_num=5,Ins + Del,100,0.0,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=False_rs_num=5,Insertion,100,0.0,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=False_rs_num=5,Sub + Del,100,0.0,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=False_rs_num=5,Sub + Ins,100,0.0,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=False_rs_num=5,Substitution,100,0.0001,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=True_rs_num=0,Balanced,100,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=0,Deletion,100,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=0,Ins + Del,100,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=0,Insertion,100,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=0,Sub + Del,100,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=0,Sub + Ins,100,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=0,Substitution,100,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=1,Balanced,100,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=1,Deletion,100,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=1,Ins + Del,100,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=1,Insertion,100,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=1,Sub + Del,100,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=1,Sub + Ins,100,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=1,Substitution,100,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=2,Balanced,100,0.0,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=2,Deletion,100,0.0,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=2,Ins + Del,100,0.0,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=2,Insertion,100,0.0,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=2,Sub + Del,100,0.0,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=2,Sub + Ins,100,0.0,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=2,Substitution,100,0.0004,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=3,Balanced,100,0.0,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=3,Deletion,100,0.0,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=3,Ins + Del,100,0.0,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=3,Insertion,100,0.0,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=3,Sub + Del,100,0.0,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=3,Sub + Ins,100,0.0,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=3,Substitution,100,0.0008,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=4,Balanced,100,0.0,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=4,Deletion,100,0.0,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=4,Ins + Del,100,0.0,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=4,Insertion,100,0.0,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=4,Sub + Del,100,0.0,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=4,Sub + Ins,100,0.0,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=4,Substitution,100,0.002,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=5,Balanced,100,0.0,100.0,1.7036753445635529,100,100
+wukong,add_redundancy=True_rs_num=5,Deletion,100,0.0,100.0,1.7036753445635529,100,100
+wukong,add_redundancy=True_rs_num=5,Ins + Del,100,0.0,100.0,1.7036753445635529,100,100
+wukong,add_redundancy=True_rs_num=5,Insertion,100,0.0,100.0,1.7036753445635529,100,100
+wukong,add_redundancy=True_rs_num=5,Sub + Del,100,0.0,100.0,1.7036753445635529,100,100
+wukong,add_redundancy=True_rs_num=5,Sub + Ins,100,0.0,100.0,1.7036753445635529,100,100
+wukong,add_redundancy=True_rs_num=5,Substitution,100,0.001,100.0,1.7036753445635529,100,100
+yinyang,mean=1,Balanced,100,0.0,100.0,0.5956163859111792,100,100
+yinyang,mean=1,Deletion,100,0.0,100.0,0.5956163859111792,100,100
+yinyang,mean=1,Ins + Del,100,0.0,100.0,0.5956163859111792,100,100
+yinyang,mean=1,Insertion,100,0.0,100.0,0.5956163859111792,100,100
+yinyang,mean=1,Sub + Del,100,0.0,100.0,0.5956163859111792,100,100
+yinyang,mean=1,Sub + Ins,100,0.0,100.0,0.5956163859111792,100,100
+yinyang,mean=1,Substitution,100,0.0,100.0,0.5956163859111792,100,100
+church,add_redundancy=False_rs_num=0,Balanced,90,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=0,Deletion,90,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=0,Ins + Del,90,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=0,Insertion,90,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=0,Sub + Del,90,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=0,Sub + Ins,90,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=0,Substitution,90,0.0,100.0,1.0336906584992342,100,100
+church,add_redundancy=False_rs_num=1,Balanced,90,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=1,Deletion,90,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=1,Ins + Del,90,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=1,Insertion,90,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=1,Sub + Del,90,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=1,Sub + Ins,90,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=1,Substitution,90,0.0,100.0,1.0911179173047474,100,100
+church,add_redundancy=False_rs_num=2,Balanced,90,0.0,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=2,Deletion,90,0.0,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=2,Ins + Del,90,0.0,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=2,Insertion,90,0.0,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=2,Sub + Del,90,0.0,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=2,Sub + Ins,90,0.0,100.0,1.1294027565084226,100,100
+church,add_redundancy=False_rs_num=2,Substitution,90,0.0005,92.0,1.1294027565084226,92,100
+church,add_redundancy=False_rs_num=3,Balanced,90,0.0,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=3,Deletion,90,0.0,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=3,Ins + Del,90,0.0,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=3,Insertion,90,0.0,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=3,Sub + Del,90,0.0,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=3,Sub + Ins,90,0.0,100.0,1.1868300153139355,100,100
+church,add_redundancy=False_rs_num=3,Substitution,90,0.0005,91.0,1.1868300153139355,91,100
+church,add_redundancy=False_rs_num=4,Balanced,90,0.0,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=4,Deletion,90,0.0,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=4,Ins + Del,90,0.0,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=4,Insertion,90,0.0,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=4,Sub + Del,90,0.0,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=4,Sub + Ins,90,0.0,100.0,1.2442572741194486,100,100
+church,add_redundancy=False_rs_num=4,Substitution,90,0.001,98.0,1.2442572741194486,98,100
+church,add_redundancy=False_rs_num=5,Balanced,90,0.0,100.0,1.3208269525267995,100,100
+church,add_redundancy=False_rs_num=5,Deletion,90,0.0,100.0,1.3208269525267995,100,100
+church,add_redundancy=False_rs_num=5,Ins + Del,90,0.0,100.0,1.3208269525267995,100,100
+church,add_redundancy=False_rs_num=5,Insertion,90,0.0,100.0,1.3208269525267995,100,100
+church,add_redundancy=False_rs_num=5,Sub + Del,90,0.0,100.0,1.3208269525267995,100,100
+church,add_redundancy=False_rs_num=5,Sub + Ins,90,0.0,100.0,1.3208269525267995,100,100
+church,add_redundancy=False_rs_num=5,Substitution,90,0.002,90.0,1.3208269525267995,90,100
+church,add_redundancy=True_rs_num=0,Balanced,90,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=0,Deletion,90,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=0,Ins + Del,90,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=0,Insertion,90,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=0,Sub + Del,90,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=0,Sub + Ins,90,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=0,Substitution,90,0.0,100.0,1.569678407350689,100,100
+church,add_redundancy=True_rs_num=1,Balanced,90,0.0001,96.0,1.6271056661562022,96,100
+church,add_redundancy=True_rs_num=1,Deletion,90,0.0001,93.0,1.6271056661562022,93,100
+church,add_redundancy=True_rs_num=1,Ins + Del,90,0.0001,91.0,1.6271056661562022,91,100
+church,add_redundancy=True_rs_num=1,Insertion,90,0.0002,91.0,1.6271056661562022,91,100
+church,add_redundancy=True_rs_num=1,Sub + Del,90,0.0001,96.0,1.6271056661562022,96,100
+church,add_redundancy=True_rs_num=1,Sub + Ins,90,0.0001,97.0,1.6271056661562022,97,100
+church,add_redundancy=True_rs_num=1,Substitution,90,0.0002,93.0,1.6271056661562022,93,100
+church,add_redundancy=True_rs_num=2,Balanced,90,0.0001,90.0,1.7228177641653906,90,100
+church,add_redundancy=True_rs_num=2,Deletion,90,0.0,100.0,1.7228177641653906,100,100
+church,add_redundancy=True_rs_num=2,Ins + Del,90,0.0,100.0,1.7228177641653906,100,100
+church,add_redundancy=True_rs_num=2,Insertion,90,0.0001,95.0,1.7228177641653906,95,100
+church,add_redundancy=True_rs_num=2,Sub + Del,90,0.0001,95.0,1.7228177641653906,95,100
+church,add_redundancy=True_rs_num=2,Sub + Ins,90,0.0003,90.0,1.7228177641653906,90,100
+church,add_redundancy=True_rs_num=2,Substitution,90,0.001,93.0,1.7228177641653906,93,100
+church,add_redundancy=True_rs_num=3,Balanced,90,0.0002,94.0,1.7802450229709037,94,100
+church,add_redundancy=True_rs_num=3,Deletion,90,0.0001,97.0,1.7802450229709037,97,100
+church,add_redundancy=True_rs_num=3,Ins + Del,90,0.0002,91.0,1.7802450229709037,91,100
+church,add_redundancy=True_rs_num=3,Insertion,90,0.0001,95.0,1.7802450229709037,95,100
+church,add_redundancy=True_rs_num=3,Sub + Del,90,0.0002,98.0,1.7802450229709037,98,100
+church,add_redundancy=True_rs_num=3,Sub + Ins,90,0.0003,97.0,1.7802450229709037,97,100
+church,add_redundancy=True_rs_num=3,Substitution,90,0.002,95.0,1.7802450229709037,95,100
+church,add_redundancy=True_rs_num=4,Balanced,90,0.0001,97.0,1.856814701378254,97,100
+church,add_redundancy=True_rs_num=4,Deletion,90,0.0001,93.0,1.856814701378254,93,100
+church,add_redundancy=True_rs_num=4,Ins + Del,90,0.0002,91.0,1.856814701378254,91,100
+church,add_redundancy=True_rs_num=4,Insertion,90,0.0001,94.0,1.856814701378254,94,100
+church,add_redundancy=True_rs_num=4,Sub + Del,90,0.0003,94.0,1.856814701378254,94,100
+church,add_redundancy=True_rs_num=4,Sub + Ins,90,0.0003,93.0,1.856814701378254,93,100
+church,add_redundancy=True_rs_num=4,Substitution,90,0.005,90.0,1.856814701378254,90,100
+church,add_redundancy=True_rs_num=5,Balanced,90,0.0002,92.0,1.97166921898928,92,100
+church,add_redundancy=True_rs_num=5,Deletion,90,0.0002,90.0,1.97166921898928,90,100
+church,add_redundancy=True_rs_num=5,Ins + Del,90,0.0001,96.0,1.97166921898928,96,100
+church,add_redundancy=True_rs_num=5,Insertion,90,0.0001,94.0,1.97166921898928,94,100
+church,add_redundancy=True_rs_num=5,Sub + Del,90,0.0002,96.0,1.97166921898928,96,100
+church,add_redundancy=True_rs_num=5,Sub + Ins,90,0.0003,92.0,1.97166921898928,92,100
+church,add_redundancy=True_rs_num=5,Substitution,90,0.004,93.0,1.97166921898928,93,100
+gcplus,gcplus_c1=1,Balanced,90,0.0,100.0,0.7115237366003063,100,100
+gcplus,gcplus_c1=1,Deletion,90,0.0004,91.0,0.7115237366003063,91,100
+gcplus,gcplus_c1=1,Ins + Del,90,0.0003,91.0,0.7115237366003063,91,100
+gcplus,gcplus_c1=1,Insertion,90,0.0003,92.0,0.7115237366003063,92,100
+gcplus,gcplus_c1=1,Sub + Del,90,0.0,100.0,0.7115237366003063,100,100
+gcplus,gcplus_c1=1,Sub + Ins,90,0.0,100.0,0.7115237366003063,100,100
+gcplus,gcplus_c1=1,Substitution,90,0.0,100.0,0.7115237366003063,100,100
+gcplus,gcplus_c1=2,Balanced,90,0.0006,93.0,0.7356431852986217,93,100
+gcplus,gcplus_c1=2,Deletion,90,0.0008,92.0,0.7356431852986217,92,100
+gcplus,gcplus_c1=2,Ins + Del,90,0.0006,95.0,0.7356431852986217,95,100
+gcplus,gcplus_c1=2,Insertion,90,0.0007,91.0,0.7356431852986217,91,100
+gcplus,gcplus_c1=2,Sub + Del,90,0.0005,92.0,0.7356431852986217,92,100
+gcplus,gcplus_c1=2,Sub + Ins,90,0.0006,92.0,0.7356431852986217,92,100
+gcplus,gcplus_c1=2,Substitution,90,0.0007,93.0,0.7356431852986217,93,100
+gcplus,gcplus_c1=3,Balanced,90,0.001,95.0,0.7597626339969372,95,100
+gcplus,gcplus_c1=3,Deletion,90,0.001,99.0,0.7597626339969372,99,100
+gcplus,gcplus_c1=3,Ins + Del,90,0.001,95.0,0.7597626339969372,95,100
+gcplus,gcplus_c1=3,Insertion,90,0.001,95.0,0.7597626339969372,95,100
+gcplus,gcplus_c1=3,Sub + Del,90,0.001,91.0,0.7597626339969372,91,100
+gcplus,gcplus_c1=3,Sub + Ins,90,0.001,93.0,0.7597626339969372,93,100
+gcplus,gcplus_c1=3,Substitution,90,0.0008,92.0,0.7597626339969372,92,100
+gcplus,gcplus_c1=4,Balanced,90,0.002,97.0,0.7838820826952527,97,100
+gcplus,gcplus_c1=4,Deletion,90,0.002,90.0,0.7838820826952527,90,100
+gcplus,gcplus_c1=4,Ins + Del,90,0.002,91.0,0.7838820826952527,91,100
+gcplus,gcplus_c1=4,Insertion,90,0.002,93.0,0.7838820826952527,93,100
+gcplus,gcplus_c1=4,Sub + Del,90,0.002,96.0,0.7838820826952527,96,100
+gcplus,gcplus_c1=4,Sub + Ins,90,0.002,97.0,0.7838820826952527,97,100
+gcplus,gcplus_c1=4,Substitution,90,0.002,95.0,0.7838820826952527,95,100
+gcplus,gcplus_c1=5,Balanced,90,0.003,94.0,0.8080015313935681,94,100
+gcplus,gcplus_c1=5,Deletion,90,0.003,90.0,0.8080015313935681,90,100
+gcplus,gcplus_c1=5,Ins + Del,90,0.001,98.0,0.8080015313935681,98,100
+gcplus,gcplus_c1=5,Insertion,90,0.003,90.0,0.8080015313935681,90,100
+gcplus,gcplus_c1=5,Sub + Del,90,0.003,95.0,0.8080015313935681,95,100
+gcplus,gcplus_c1=5,Sub + Ins,90,0.003,95.0,0.8080015313935681,95,100
+gcplus,gcplus_c1=5,Substitution,90,0.002,98.0,0.8080015313935681,98,100
+goldman,mean=1,Balanced,90,0.0,100.0,2.5266079632465543,100,100
+goldman,mean=1,Deletion,90,0.0,100.0,2.5266079632465543,100,100
+goldman,mean=1,Ins + Del,90,0.0,100.0,2.5266079632465543,100,100
+goldman,mean=1,Insertion,90,0.0,100.0,2.5266079632465543,100,100
+goldman,mean=1,Sub + Del,90,0.0,100.0,2.5266079632465543,100,100
+goldman,mean=1,Sub + Ins,90,0.0,100.0,2.5266079632465543,100,100
+goldman,mean=1,Substitution,90,0.0,100.0,2.5266079632465543,100,100
+hedges,hedges_coderate=1,Balanced,90,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=1,Deletion,90,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=1,Ins + Del,90,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=1,Insertion,90,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=1,Sub + Del,90,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=1,Sub + Ins,90,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=1,Substitution,90,0.01,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=2,Balanced,90,0.04,99.0,4.8813169984686064,99,100
+hedges,hedges_coderate=2,Deletion,90,0.03,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=2,Ins + Del,90,0.04,99.0,4.8813169984686064,99,100
+hedges,hedges_coderate=2,Insertion,90,0.04,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=2,Sub + Del,90,0.03,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=2,Sub + Ins,90,0.04,93.0,4.8813169984686064,93,100
+hedges,hedges_coderate=2,Substitution,90,0.03,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=3,Balanced,90,0.06,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=3,Deletion,90,0.05,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=3,Ins + Del,90,0.07,94.0,4.8813169984686064,94,100
+hedges,hedges_coderate=3,Insertion,90,0.07,98.0,4.8813169984686064,98,100
+hedges,hedges_coderate=3,Sub + Del,90,0.06,96.0,4.8813169984686064,96,100
+hedges,hedges_coderate=3,Sub + Ins,90,0.06,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=3,Substitution,90,0.06,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Balanced,90,0.1,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Deletion,90,0.09,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Ins + Del,90,0.1,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Insertion,90,0.1,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Sub + Del,90,0.1,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Sub + Ins,90,0.1,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=4,Substitution,90,0.1,100.0,4.8813169984686064,100,100
+hedges,hedges_coderate=5,Balanced,90,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=5,Deletion,90,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=5,Ins + Del,90,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=5,Insertion,90,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=5,Sub + Del,90,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=5,Sub + Ins,90,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=5,Substitution,90,0.1,100.0,9.762633996937211,100,100
+hedges,hedges_coderate=6,Balanced,90,0.1,100.0,14.643950995405818,100,100
+hedges,hedges_coderate=6,Deletion,90,0.1,100.0,14.643950995405818,100,100
+hedges,hedges_coderate=6,Ins + Del,90,0.2,100.0,14.643950995405818,100,100
+hedges,hedges_coderate=6,Insertion,90,0.2,100.0,14.643950995405818,100,100
+hedges,hedges_coderate=6,Sub + Del,90,0.1,100.0,14.643950995405818,100,100
+hedges,hedges_coderate=6,Sub + Ins,90,0.1,100.0,14.643950995405818,100,100
+hedges,hedges_coderate=6,Substitution,90,0.1,100.0,14.643950995405818,100,100
+max_density,reed_solo_percentage=0.5,Balanced,90,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.5,Deletion,90,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.5,Ins + Del,90,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.5,Insertion,90,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.5,Sub + Del,90,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.5,Sub + Ins,90,0.0,100.0,1.0911179173047474,100,100
+max_density,reed_solo_percentage=0.5,Substitution,90,0.0004,91.0,1.0911179173047474,91,100
+max_density,reed_solo_percentage=0.6,Balanced,90,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.6,Deletion,90,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.6,Ins + Del,90,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.6,Insertion,90,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.6,Sub + Del,90,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.6,Sub + Ins,90,0.0,100.0,0.8996937212863706,100,100
+max_density,reed_solo_percentage=0.6,Substitution,90,0.0003,90.0,0.8996937212863706,90,100
+max_density,reed_solo_percentage=0.7,Balanced,90,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.7,Deletion,90,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.7,Ins + Del,90,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.7,Insertion,90,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.7,Sub + Del,90,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.7,Sub + Ins,90,0.0,100.0,0.7656967840735069,100,100
+max_density,reed_solo_percentage=0.7,Substitution,90,0.0002,96.0,0.7656967840735069,96,100
+max_density,reed_solo_percentage=0.8,Balanced,90,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.8,Deletion,90,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.8,Ins + Del,90,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.8,Insertion,90,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.8,Sub + Del,90,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.8,Sub + Ins,90,0.0,100.0,0.6891271056661562,100,100
+max_density,reed_solo_percentage=0.8,Substitution,90,0.0004,94.0,0.6891271056661562,94,100
+max_density,reed_solo_percentage=0.9,Balanced,90,0.0,100.0,0.6125574272588055,100,100
+max_density,reed_solo_percentage=0.9,Deletion,90,0.0,100.0,0.6125574272588055,100,100
+max_density,reed_solo_percentage=0.9,Ins + Del,90,0.0,100.0,0.6125574272588055,100,100
+max_density,reed_solo_percentage=0.9,Insertion,90,0.0,100.0,0.6125574272588055,100,100
+max_density,reed_solo_percentage=0.9,Sub + Del,90,0.0,100.0,0.6125574272588055,100,100
+max_density,reed_solo_percentage=0.9,Sub + Ins,90,0.0,100.0,0.6125574272588055,100,100
+max_density,reed_solo_percentage=0.9,Substitution,90,0.0007,94.0,0.6125574272588055,94,100
+no_homopolymer,reed_solo_percentage=0.5,Balanced,90,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.5,Deletion,90,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.5,Ins + Del,90,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.5,Insertion,90,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.5,Sub + Del,90,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.5,Sub + Ins,90,0.0,100.0,2.086523736600306,100,100
+no_homopolymer,reed_solo_percentage=0.5,Substitution,90,0.0002,93.0,2.086523736600306,93,100
+no_homopolymer,reed_solo_percentage=0.6,Balanced,90,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.6,Deletion,90,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.6,Ins + Del,90,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.6,Insertion,90,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.6,Sub + Del,90,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.6,Sub + Ins,90,0.0,100.0,1.7993874425727412,100,100
+no_homopolymer,reed_solo_percentage=0.6,Substitution,90,0.0001,99.0,1.7993874425727412,99,100
+no_homopolymer,reed_solo_percentage=0.7,Balanced,90,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.7,Deletion,90,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.7,Ins + Del,90,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.7,Insertion,90,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.7,Sub + Del,90,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.7,Sub + Ins,90,0.0,100.0,1.569678407350689,100,100
+no_homopolymer,reed_solo_percentage=0.7,Substitution,90,0.0003,91.0,1.569678407350689,91,100
+no_homopolymer,reed_solo_percentage=0.8,Balanced,90,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.8,Deletion,90,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.8,Ins + Del,90,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.8,Insertion,90,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.8,Sub + Del,90,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.8,Sub + Ins,90,0.0,100.0,1.3208269525267995,100,100
+no_homopolymer,reed_solo_percentage=0.8,Substitution,90,0.0004,92.0,1.3208269525267995,92,100
+no_homopolymer,reed_solo_percentage=0.9,Balanced,90,0.0,100.0,1.2059724349157734,100,100
+no_homopolymer,reed_solo_percentage=0.9,Deletion,90,0.0,100.0,1.2059724349157734,100,100
+no_homopolymer,reed_solo_percentage=0.9,Ins + Del,90,0.0,100.0,1.2059724349157734,100,100
+no_homopolymer,reed_solo_percentage=0.9,Insertion,90,0.0,100.0,1.2059724349157734,100,100
+no_homopolymer,reed_solo_percentage=0.9,Sub + Del,90,0.0,100.0,1.2059724349157734,100,100
+no_homopolymer,reed_solo_percentage=0.9,Sub + Ins,90,0.0,100.0,1.2059724349157734,100,100
+no_homopolymer,reed_solo_percentage=0.9,Substitution,90,0.0002,95.0,1.2059724349157734,95,100
+wukong,add_redundancy=False_rs_num=0,Balanced,90,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=0,Deletion,90,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=0,Ins + Del,90,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=0,Insertion,90,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=0,Sub + Del,90,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=0,Sub + Ins,90,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=0,Substitution,90,0.0,100.0,0.6891271056661562,100,100
+wukong,add_redundancy=False_rs_num=1,Balanced,90,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=1,Deletion,90,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=1,Ins + Del,90,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=1,Insertion,90,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=1,Sub + Del,90,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=1,Sub + Ins,90,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=1,Substitution,90,0.0,100.0,0.7082695252679939,100,100
+wukong,add_redundancy=False_rs_num=2,Balanced,90,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=2,Deletion,90,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=2,Ins + Del,90,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=2,Insertion,90,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=2,Sub + Del,90,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=2,Sub + Ins,90,0.0,100.0,0.7465543644716692,100,100
+wukong,add_redundancy=False_rs_num=2,Substitution,90,0.0003,96.0,0.7465543644716692,96,100
+wukong,add_redundancy=False_rs_num=3,Balanced,90,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=3,Deletion,90,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=3,Ins + Del,90,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=3,Insertion,90,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=3,Sub + Del,90,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=3,Sub + Ins,90,0.0,100.0,0.8039816232771823,100,100
+wukong,add_redundancy=False_rs_num=3,Substitution,90,0.0003,93.0,0.8039816232771823,93,100
+wukong,add_redundancy=False_rs_num=4,Balanced,90,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=4,Deletion,90,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=4,Ins + Del,90,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=4,Insertion,90,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=4,Sub + Del,90,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=4,Sub + Ins,90,0.0,100.0,1.225114854517611,100,100
+wukong,add_redundancy=False_rs_num=4,Substitution,90,0.0009,94.0,1.225114854517611,94,100
+wukong,add_redundancy=False_rs_num=5,Balanced,90,0.0,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=False_rs_num=5,Deletion,90,0.0,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=False_rs_num=5,Ins + Del,90,0.0,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=False_rs_num=5,Insertion,90,0.0,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=False_rs_num=5,Sub + Del,90,0.0,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=False_rs_num=5,Sub + Ins,90,0.0,100.0,1.3016845329249618,100,100
+wukong,add_redundancy=False_rs_num=5,Substitution,90,0.0009,92.0,1.3016845329249618,92,100
+wukong,add_redundancy=True_rs_num=0,Balanced,90,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=0,Deletion,90,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=0,Ins + Del,90,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=0,Insertion,90,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=0,Sub + Del,90,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=0,Sub + Ins,90,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=0,Substitution,90,0.0,100.0,1.3782542113323124,100,100
+wukong,add_redundancy=True_rs_num=1,Balanced,90,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=1,Deletion,90,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=1,Ins + Del,90,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=1,Insertion,90,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=1,Sub + Del,90,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=1,Sub + Ins,90,0.0,100.0,1.5122511485451762,100,100
+wukong,add_redundancy=True_rs_num=1,Substitution,90,0.0001,99.0,1.5122511485451762,99,100
+wukong,add_redundancy=True_rs_num=2,Balanced,90,0.0,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=2,Deletion,90,0.0,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=2,Ins + Del,90,0.0,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=2,Insertion,90,0.0,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=2,Sub + Del,90,0.0,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=2,Sub + Ins,90,0.0,100.0,1.4739663093415007,100,100
+wukong,add_redundancy=True_rs_num=2,Substitution,90,0.001,93.0,1.4739663093415007,93,100
+wukong,add_redundancy=True_rs_num=3,Balanced,90,0.0,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=3,Deletion,90,0.0,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=3,Ins + Del,90,0.0,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=3,Insertion,90,0.0,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=3,Sub + Del,90,0.0,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=3,Sub + Ins,90,0.0,100.0,1.4931087289433385,100,100
+wukong,add_redundancy=True_rs_num=3,Substitution,90,0.001,94.0,1.4931087289433385,94,100
+wukong,add_redundancy=True_rs_num=4,Balanced,90,0.0,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=4,Deletion,90,0.0,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=4,Ins + Del,90,0.0,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=4,Insertion,90,0.0,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=4,Sub + Del,90,0.0,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=4,Sub + Ins,90,0.0,100.0,1.6462480857580395,100,100
+wukong,add_redundancy=True_rs_num=4,Substitution,90,0.003,98.0,1.6462480857580395,98,100
+wukong,add_redundancy=True_rs_num=5,Balanced,90,0.0,100.0,1.7036753445635529,100,100
+wukong,add_redundancy=True_rs_num=5,Deletion,90,0.0,100.0,1.7036753445635529,100,100
+wukong,add_redundancy=True_rs_num=5,Ins + Del,90,0.0,100.0,1.7036753445635529,100,100
+wukong,add_redundancy=True_rs_num=5,Insertion,90,0.0,100.0,1.7036753445635529,100,100
+wukong,add_redundancy=True_rs_num=5,Sub + Del,90,0.0,100.0,1.7036753445635529,100,100
+wukong,add_redundancy=True_rs_num=5,Sub + Ins,90,0.0,100.0,1.7036753445635529,100,100
+wukong,add_redundancy=True_rs_num=5,Substitution,90,0.004,94.0,1.7036753445635529,94,100
+yinyang,mean=1,Balanced,90,0.0,100.0,0.5956163859111792,100,100
+yinyang,mean=1,Deletion,90,0.0,100.0,0.5956163859111792,100,100
+yinyang,mean=1,Ins + Del,90,0.0,100.0,0.5956163859111792,100,100
+yinyang,mean=1,Insertion,90,0.0,100.0,0.5956163859111792,100,100
+yinyang,mean=1,Sub + Del,90,0.0,100.0,0.5956163859111792,100,100
+yinyang,mean=1,Sub + Ins,90,0.0,100.0,0.5956163859111792,100,100
+yinyang,mean=1,Substitution,90,0.0,100.0,0.5956163859111792,100,100
