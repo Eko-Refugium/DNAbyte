@@ -122,12 +122,31 @@ def decode(method=None, model_path=None, input_path=None, output_path=None,
         dna_sequences = data_handle.read_dna_file(input_path, need_log)
 
         output_matrix, size = method.decode(dna_sequences, need_log)
+        print("YYC decoded matrix rows:", len(output_matrix))
+        print("YYC decoded matrix columns:", len(output_matrix[0]) if output_matrix else 0)
+        print("YYC expected output bytes:", size)
+        
 
         if verify is not None:
             output_matrix = verify.verify_for_matrix(output_matrix, need_log)
 
         if has_index:
             indexes, data_set = index_operator.divide_all(output_matrix, need_log)
-            output_matrix = index_operator.sort_order(indexes, data_set, need_log)
 
+            print("Number of indexes:", len(indexes))
+            print("Unique indexes:", len(set(indexes)))
+            print("Minimum index:", min(indexes))
+            print("Maximum index:", max(indexes))
+            print("Missing indexes:", sorted(set(range(len(indexes))) - set(indexes)))
+            print("Duplicate indexes:", sorted(
+                index for index in set(indexes) if indexes.count(index) > 1
+            ))
+            output_matrix = index_operator.sort_order(indexes, data_set, need_log)
+        print("Size passed to writer:", size)
+        print("Matrix dimensions:", len(output_matrix),
+            len(output_matrix[0]) if output_matrix else 0)
+
+        data_handle.write_all_from_binary(
+            output_path, output_matrix, size, need_log
+        )
         data_handle.write_all_from_binary(output_path, output_matrix, size, need_log)

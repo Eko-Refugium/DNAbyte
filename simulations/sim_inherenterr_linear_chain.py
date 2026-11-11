@@ -12,18 +12,18 @@ from auxiliary import create_text_files
 
 
 # define parameters of the simulation
-repeats = 10
-iid_error_rate = [y for y in [0,0.02,0.04,0.06,0.08,0.1] for _ in range(repeats)]
+repeats = 150
+iid_error_rate = [y for y in [0,0.1,0.11,0.12,0.13,0.14,0.15,0.16,0.17,0.18,0.19,0.2,0.21,0.22,0.23,0.24,0.25,0.26,0.27,0.28,0.29,0.3,0.31,0.32,0.33] for _ in range(repeats)]
 
 
 # set other parameters
 params = Params.params_range(
         name='sim_linear_chain_noEC',
-        file_paths=['./simulations/simfiles/textfile_40b.txt'],
-        binarization_method='compressed',
+        filename='textfile_40b.txt',
+        binarization_method='default',
         assembly_structure='linear_assembly',
         encoding_method='linear_chain',
-        library_name='lib_simple_30_400.csv',
+        library_name='20bp_Lib.csv',
         mean=1,
         vol=1000000 / Avogadro,
         std_dev=0,

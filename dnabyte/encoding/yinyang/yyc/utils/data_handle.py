@@ -81,6 +81,10 @@ def read_binary_from_all(path, segment_length=120, need_log=False):
 
 # noinspection PyBroadException,PyProtectedMember
 def write_all_from_binary(path, matrix, size, need_log=False):
+    print("Writer received size:", size)
+    print("Writer matrix rows:", len(matrix))
+    print("Writer matrix columns:", len(matrix[0]) if matrix else 0)
+    print("Writer requested bytes:", size)
     """
     introduction: Writing binary matrix to document.
 
@@ -119,6 +123,7 @@ def write_all_from_binary(path, matrix, size, need_log=False):
                             bit_index = 0
                             temp_byte = 0
                             size -= 1
+            print("Writer bytes remaining:", size)
     except IOError:
         log.output(log.ERROR, str(__name__), str(sys._getframe().f_code.co_name),
                    "The file selection operation was not performed correctly. Please execute the operation again!")

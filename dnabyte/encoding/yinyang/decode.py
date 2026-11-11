@@ -36,7 +36,12 @@ def decode(data, params, logger):
             suffix=".bin"
         )
         temp_output.close()
-
+        if logger:
+            logger.info(f"Input DNA sequences: {len(data.data)}")
+            logger.info(
+                "Input sequence lengths: %s",
+                [len(seq) for seq in data.data[:10]]
+            )
         # Decode using the saved YYC model
         pipeline.decode(
             model_path=params.yinyang_model,
@@ -45,6 +50,8 @@ def decode(data, params, logger):
             has_index=True,
             need_log=False,
         )
+        if logger:
+            logger.info(f"YYC output file size: {os.path.getsize(temp_output.name)} bytes")
 
 
         # Read decoded binary
@@ -60,6 +67,10 @@ def decode(data, params, logger):
 
         # Remove byte padding that was added during encode
         bits = bits[:params.yinyang_total_bits]
+        if logger:
+            logger.info(f"Original bit length: {params.yinyang_total_bits}")
+            logger.info(f"Decoded byte length: {len(binary)}")
+            logger.info(f"Decoded bit length before trim: {len(binary) * 8}")
 
         return bits, True, {}
 

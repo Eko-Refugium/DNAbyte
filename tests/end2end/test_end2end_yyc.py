@@ -13,26 +13,22 @@ params_list = [
         # encoding parameters
         encoding_method='yinyang',
         binarization_method='default',
-        sequence_length=200,
-        max_homopolymer=3,
-        max_content=0.6,
-        rs_num=2,
-        mean=500,
-        add_redundancy=False,
-        add_primer=False,
-        primer_length=20,
+        sequence_length=100,
+        # max_homopolymer=3,
+        # max_content=0.6,
+        mean=1,
 
         # error channels
         storage_conditions=None,
         synthesis_method='nosynthpoly',
         sequencing_method='iid',
-        iid_error_rate=0.05,
+        iid_error_rate=0.0005,
         mmseqs_identity=0.8,
         mmseq_min=470,
         
-        clustering_method='mmseq',
+        clustering_method='pass_through',
         
-        recovery_method='debruijn',
+        recovery_method='pass_through',
     ),
 ]
 
