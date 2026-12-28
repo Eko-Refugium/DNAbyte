@@ -21,7 +21,7 @@ from dnabyte.data_classes.base import Data
 from dnabyte.data_classes.binarycode import BinaryCode
 from dnabyte.data_classes.nucleobasecode import NucleobaseCode
 from dnabyte.data_classes.insilicodna import InSilicoDNA
-from dnabyte.data_classes.clustered_dna import ClusteredDNA
+from dnabyte.data_classes.clusteredcode import ClusteredDNA
 
 from dnabyte.encode import Encode
 from dnabyte.library import Library
