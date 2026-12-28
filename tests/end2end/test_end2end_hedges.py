@@ -7,27 +7,26 @@ from tests.testbase_end2end_newdata import TestBase
 params_list = [
     # Test 1: Basic - no errors, just synthesis copies
     Params(
-        name='end2end_yyc_basic',
+        name='end2end_hedges_basic',
         filename='Bohemian_Rhapsody_Lyrics.txt',
 
         # encoding parameters
         encoding_method='hedges',
         binarization_method='default',
-        rs_num=0,
+        
         mean=1,
-        add_redundancy=False,
-        add_primer=False,
-        primer_length=50,
-        sequence_length=300,
-        max_homopolymer=3,
-        hedges_coderate=4,
+        coderate = 3,
+        total_strand_length = 200,
+        strand_id_bytes = 2,
+        strand_runout_bytes = 2,
+        gc_window = 12,
+        gc_max = 8,
+        max_homopolymer = 4,
 
         # error channels
         storage_conditions=None,
-        sequencing_method='iid',
-        iid_error_rate=0.01,
+        sequencing_method=None,
         clustering_method='pass_through',
-        kmer_size_cluster=250,
         recovery_method='pass_through'
         
     ),

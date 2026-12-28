@@ -1,7 +1,7 @@
 import traceback
 
 
-from dnabyte.encoding.hedges.hedges_python import decode_hedges
+from dnabyte.encoding.hedges.hedges_pathon_wrapper.hedges_python import decode_hedges
 
 
 def decode(data, params, logger=None):

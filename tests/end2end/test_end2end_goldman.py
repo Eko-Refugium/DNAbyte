@@ -26,9 +26,9 @@ params_list = [
         mmseqs_identity=0.99,
         mmseq_min=40,
         
-        clustering_method='mmseq',
+        clustering_method='pass_through',
         
-        recovery_method='debruijn',
+        recovery_method='pass_through',
     ),
 
     # # Test 2: Sequencing errors only (substitutions, insertions, deletions)

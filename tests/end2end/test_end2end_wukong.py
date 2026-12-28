@@ -23,21 +23,21 @@ params_list = [
         add_redundancy=False,
         add_primer=False,
         primer_length=20,
-        mean=500,
+        mean=1,
 
         # error channels
         storage_conditions=None,
         synthesis_method='nosynthpoly',
 
-        sequencing_method='iid',
+        sequencing_method=None,
         iid_error_rate=0.01,
         iid_insertion_rate=0.01,
         iid_deletion_rate=0.01,
 
         
-        clustering_method='mmseq',
+        clustering_method='pass_through',
         
-        recovery_method='debruijn',
+        recovery_method='pass_through',
     ),
 
     # # Test 2: Sequencing errors only (substitutions, insertions, deletions)

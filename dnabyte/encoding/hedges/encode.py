@@ -1,7 +1,7 @@
 from dnabyte.encode import Encode
 import traceback
-from dnabyte.encoding.hedges.hedges_python import encode_hedges
-import dnabyte.encoding.hedges.hedges_python as hedges_python
+from dnabyte.encoding.hedges.hedges_pathon_wrapper.hedges_python import encode_hedges
+import dnabyte.encoding.hedges.hedges_pathon_wrapper.hedges_python as hedges_python
 
 
 def bitstring_to_bytes(s):

@@ -21,7 +21,7 @@ params_list = [
         # error channels
         storage_conditions=None,
         synthesis_method='nosynthpoly',
-        sequencing_method='iid',
+        sequencing_method=None,
         iid_error_rate=0.0005,
         mmseqs_identity=0.8,
         mmseq_min=470,

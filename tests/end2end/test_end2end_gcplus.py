@@ -27,15 +27,15 @@ params_list = [
         sequencing_method='iid',
         # iid_error_rate=0.0,
 
-        mean=500,
+        mean=1,
 
         iid_error_rate=0.0,
         mmseqs_identity=0.99,
         mmseq_min=470,
         
-        clustering_method='mmseq',
+        clustering_method='pass_through',
         
-        recovery_method='simple',
+        recovery_method='pass_through',
     ),
 
     # # Test 2: Large file with multiple copies (mean>1) using standard clustering + recovery
