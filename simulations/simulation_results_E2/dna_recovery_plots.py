@@ -1,5 +1,6 @@
 
 import os
+import re
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -152,6 +153,14 @@ for profile in profiles:
         index=[m for m in row_order if m in heatmap.index]
     )
 
+    # Extract redundancy information for each method
+    method_redundancy = {}
+    for method in heatmap.index:
+        config = sub[sub["method"] == method]["configuration"].iloc[0] if any(sub["method"] == method) else ""
+        redundancy_match = re.search(r"add_redundancy=(True|False)", str(config), re.IGNORECASE)
+        has_redundancy = redundancy_match and redundancy_match.group(1).lower() == "true"
+        method_redundancy[method] = has_redundancy
+
     fig_height = max(7, 0.28 * len(heatmap))
 
     fig, ax = plt.subplots(
@@ -234,9 +243,25 @@ for profile in profiles:
             va='center',
             clip_on=False
         )
+    
+    # Add redundancy indicators (colored rectangle) for methods with redundancy enabled
+    # Position them on the left edge of the heatmap area, within the visible region
+    for i, method in enumerate(heatmap.index):
+        if method_redundancy.get(method, False):
+            # Draw a red rectangle patch to indicate redundancy
+            from matplotlib.patches import Rectangle
+            rect = Rectangle(
+                (0.1, i + 0.1), 0.8, 0.8,
+                linewidth=2,
+                edgecolor='red',
+                facecolor='none',
+                zorder=10
+            )
+            ax.add_patch(rect)
 
     ax.set_title(
-        f"Recovery Across Error Rates\nError profile: {profile}"
+        f"Recovery Across Error Rates\nError profile: {profile}\n[Red box] = Redundancy Enabled",
+        fontsize=12
     )
     ax.set_xlabel("Total error rate")
     ax.set_ylabel("Encoding | Configuration")

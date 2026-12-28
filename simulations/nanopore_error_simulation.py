@@ -176,6 +176,27 @@ def default_values_of_encoding(encoding):
 
 
 # ============================================================
+# Default parameters for each sequencing technology
+# ============================================================
+
+def sequencing_method_params(method):
+    """Get parameters for different sequencing technologies.
+    
+    Allowed MESA sequencing IDs: 41, 40, 37, 36, 39, 38, 35
+    """
+    
+    if method == 'mesa':
+        return {
+            'sequencing_method': 'mesa',
+            'mesa_sequencing_mean': 10,
+            'mesa_sequencing_id': 39
+        }
+    
+    else:
+        raise ValueError(f"Unknown sequencing method: {method}. Allowed: mesa")
+
+
+# ============================================================
 # Nanopore sequencing simulation
 # ============================================================
 
@@ -281,6 +302,13 @@ if __name__ == '__main__':
         'hedges'
     ]
 
+    # Choose which sequencing technologies to test
+    # Allowed MESA IDs: 41, 40, 37, 36, 39, 38, 35
+    # Note: nanopore and illumina don't have detailed error tracking
+    sequencing_methods = [
+        'mesa'
+    ]
+
     base_params = {
         'filename': 'Bohemian_Rhapsody_Lyrics.txt',
         'binarization_method': 'default',
@@ -327,314 +355,270 @@ if __name__ == '__main__':
     print("\nSimulation results:")
     print(simulation_results)
 # ============================================================
-# Nanopore simulations - BOTH IDs
+# Nanopore simulations - all MESA variants, nanopore, illumina
 # ============================================================
 
-nanopore_ids = [39, 40]
+allowed_mesa_ids = [40, 37, 36, 39, 38, 35]  # All allowed MESA sequencing IDs
 num_runs = 50
 
 # Structure:
 #
-# percent_error_counts_per_error_type[39]["goldman"]["insertions"]
-# percent_error_counts_per_error_type[40]["goldman"]["insertions"]
+# percent_error_counts_per_error_type[sequencing_method][mesa_id_or_none][encoding]["insertions"]
 #
-percent_error_counts_per_error_type = {
-    39: {},
-    40: {}
-}
+percent_error_counts_per_error_type = {}
+nanopore_totals = {}
+info = {}
 
-# Keep the raw totals too, if you want them later
-nanopore_totals = {
-    39: {},
-    40: {}
-}
+print("\n" + "="*70)
+print("STARTING SEQUENCING SIMULATIONS")
+print("="*70)
 
-info = {
-    39: {},
-    40: {}
-}
+for sequencing_method in sequencing_methods:
+    
+    # Determine which variants to test
+    if sequencing_method == 'mesa':
+        method_variants = allowed_mesa_ids
+    else:
+        method_variants = [None]  # Single run for nanopore and illumina
+    
+    percent_error_counts_per_error_type[sequencing_method] = {}
+    nanopore_totals[sequencing_method] = {}
+    info[sequencing_method] = {}
+    
+    for method_variant in method_variants:
+        
+        if sequencing_method == 'mesa':
+            print(f"\n--- Testing MESA with ID {method_variant} ---")
+            variant_key = method_variant
+        else:
+            print(f"\n--- Testing {sequencing_method.upper()} ---")
+            variant_key = None
+        
+        percent_error_counts_per_error_type[sequencing_method][variant_key] = {}
+        nanopore_totals[sequencing_method][variant_key] = {}
+        info[sequencing_method][variant_key] = {}
+
+        for encoding in encodings:
+
+            if sequencing_method == 'mesa':
+                print(f"\n  Running {encoding} with MESA ID {method_variant}")
+            else:
+                print(f"\n  Running {encoding} with {sequencing_method}")
+
+            # Get sequencing parameters
+            seq_params = sequencing_method_params(sequencing_method)
+            
+            # For mesa, set the specific mesa ID
+            if sequencing_method == 'mesa':
+                seq_params['mesa_sequencing_id'] = method_variant
+
+            # Merge with encoding params
+            for key, value in seq_params.items():
+                setattr(defaultparams[encoding], key, value)
+
+            # Recreate Params object to ensure all params are valid
+            defaultparams[encoding] = Params(
+                **defaultparams[encoding].__dict__
+            )
+
+            # Accumulate results from runs
+            total_insertions = 0
+            total_deletions = 0
+            total_substitutions = 0
+            total_bp = 0
+
+            for j in range(num_runs):
+
+                print(
+                    f"    Run {j + 1}/{num_runs}",
+                    end='\r'
+                )
+
+                try:
+                    _, run_info, run_total_bp = nanopore_simulation(
+                        encoding,
+                        defaultparams[encoding]
+                    )
+
+                    # Save info
+                    info[sequencing_method][variant_key][encoding] = run_info
+
+                    # Add errors
+                    total_insertions += run_info.get(
+                        'total_insertions', 0
+                    )
+
+                    total_deletions += run_info.get(
+                        'total_deletions', 0
+                    )
+
+                    total_substitutions += run_info.get(
+                        'total_substitutions', 0
+                    )
+
+                    # Add total sequenced bp
+                    total_bp += run_total_bp
+                    
+                except Exception as e:
+                    print(f"    Error in run {j + 1}: {e}")
+                    continue
+
+            print()  # New line after progress
+
+            # Store raw totals
+            nanopore_totals[sequencing_method][variant_key][encoding] = {
+                'insertions': total_insertions,
+                'deletions': total_deletions,
+                'substitutions': total_substitutions,
+                'total_bp': total_bp
+            }
+
+            # Calculate percentage relative to TOTAL bp
+            if total_bp > 0:
+
+                percent_error_counts_per_error_type[
+                    sequencing_method
+                ][variant_key][encoding] = {
+
+                    'insertions': (
+                        total_insertions / total_bp
+                    ) * 100,
+
+                    'deletions': (
+                        total_deletions / total_bp
+                    ) * 100,
+
+                    'substitutions': (
+                        total_substitutions / total_bp
+                    ) * 100
+                }
+
+            else:
+
+                percent_error_counts_per_error_type[
+                    sequencing_method
+                ][variant_key][encoding] = {
+                    'insertions': 0,
+                    'deletions': 0,
+                    'substitutions': 0
+                }
 
 
-for nanopore_id in nanopore_ids:
+# ============================================================
+# Print results for all sequencing methods
+# ============================================================
 
-    print("\n========================================")
-    print(f"RUNNING NANOPore ID {nanopore_id}")
-    print("========================================")
+# ============================================================
+# Print results for all sequencing methods
+# ============================================================
 
-    for encoding in encodings:
+for sequencing_method in sequencing_methods:
 
-        print(f"\nRunning {encoding} with nanopore ID {nanopore_id}")
-
-        # ----------------------------------------------------
-        # Set nanopore parameters
-        # ----------------------------------------------------
-
-        defaultparams[encoding].sequencing_method = 'mesa'
-        defaultparams[encoding].mesa_sequencing_mean = 10
-        defaultparams[encoding].mesa_sequencing_id = nanopore_id
-
-        # Recreate Params object
-        defaultparams[encoding] = Params(
-            **defaultparams[encoding].__dict__
+    if sequencing_method == 'mesa':
+        method_variants = allowed_mesa_ids
+    else:
+        method_variants = [None]
+    
+    for variant_key in method_variants:
+        
+        print(
+            f"\n{'='*70}"
         )
 
-        # ----------------------------------------------------
-        # Accumulate results from 5 runs
-        # ----------------------------------------------------
+        if sequencing_method == 'mesa':
+            print(
+                f"Results: {sequencing_method.upper()} ID {variant_key}"
+            )
+        else:
+            print(
+                f"Results: {sequencing_method.upper()}"
+            )
 
-        total_insertions = 0
-        total_deletions = 0
-        total_substitutions = 0
-        total_bp = 0
+        print(
+            f"{'='*70}"
+        )
 
-        for j in range(num_runs):
+        for encoding in encodings:
+            
+            if encoding not in percent_error_counts_per_error_type[sequencing_method][variant_key]:
+                print(f"\n{encoding}: No data")
+                continue
+
+            percentages = (
+                percent_error_counts_per_error_type[
+                    sequencing_method
+                ][variant_key][encoding]
+            )
+
+            print(f"\n{encoding}")
 
             print(
-                f"  Run {j + 1}/{num_runs}"
+                f"  Insertions:    {percentages['insertions']:8.4f}%"
             )
 
-            _, run_info, run_total_bp = nanopore_simulation(
-                encoding,
-                defaultparams[encoding]
+            print(
+                f"  Deletions:     {percentages['deletions']:8.4f}%"
             )
 
-            # Save info
-            info[nanopore_id][encoding] = run_info
-
-            # Add errors
-            total_insertions += run_info.get(
-                'total_insertions', 0
+            print(
+                f"  Substitutions: {percentages['substitutions']:8.4f}%"
             )
-
-            total_deletions += run_info.get(
-                'total_deletions', 0
-            )
-
-            total_substitutions += run_info.get(
-                'total_substitutions', 0
-            )
-
-            # Add total sequenced bp
-            total_bp += run_total_bp
-
-        # ----------------------------------------------------
-        # Store raw totals
-        # ----------------------------------------------------
-
-        nanopore_totals[nanopore_id][encoding] = {
-            'insertions': total_insertions,
-            'deletions': total_deletions,
-            'substitutions': total_substitutions,
-            'total_bp': total_bp
-        }
-
-        # ----------------------------------------------------
-        # Calculate percentage relative to TOTAL bp
-        # ----------------------------------------------------
-
-        if total_bp > 0:
-
-            percent_error_counts_per_error_type[
-                nanopore_id
-            ][encoding] = {
-
-                'insertions': (
-                    total_insertions / total_bp
-                ) * 100,
-
-                'deletions': (
-                    total_deletions / total_bp
-                ) * 100,
-
-                'substitutions': (
-                    total_substitutions / total_bp
-                ) * 100
-            }
-
-        else:
-
-            percent_error_counts_per_error_type[
-                nanopore_id
-            ][encoding] = {
-                'insertions': 0,
-                'deletions': 0,
-                'substitutions': 0
-            }
 
 
 # ============================================================
-# Print results
 # ============================================================
-
-for nanopore_id in nanopore_ids:
-
-    print(
-        f"\n========================================"
-    )
-
-    print(
-        f"NANOpore ID {nanopore_id}"
-    )
-
-    print(
-        f"========================================"
-    )
-
-    for encoding in encodings:
-
-        percentages = (
-            percent_error_counts_per_error_type[
-                nanopore_id
-            ][encoding]
-        )
-
-        print(f"\n{encoding}")
-
-        print(
-            f"  Insertions: "
-            f"{percentages['insertions']:.4f}%"
-        )
-
-        print(
-            f"  Deletions: "
-            f"{percentages['deletions']:.4f}%"
-        )
-
-        print(
-            f"  Substitutions: "
-            f"{percentages['substitutions']:.4f}%"
-        )
-
-# ============================================================
-# Plot: Nanopore ID 39
+# Plot: MESA sequencing error rates (6 valid MESA IDs)
 # ============================================================
 
 x = np.arange(len(encodings))
-width = 0.25
+width = 0.15
 
-insertions_39 = [
-    percent_error_counts_per_error_type[39][e]['insertions']
-    for e in encodings
-]
+# Create subplots for each MESA ID (6 total, so 2 rows x 3 cols)
+fig, axes = plt.subplots(2, 3, figsize=(16, 10))
+fig.suptitle('MESA Sequencing Error Rates (All Valid IDs)', fontsize=14, fontweight='bold')
 
-deletions_39 = [
-    percent_error_counts_per_error_type[39][e]['deletions']
-    for e in encodings
-]
+for idx, mesa_id in enumerate(allowed_mesa_ids):
+    row = idx // 3
+    col = idx % 3
+    ax = axes[row, col]
+    
+    insertions = [
+        percent_error_counts_per_error_type['mesa'][mesa_id][e]['insertions']
+        if e in percent_error_counts_per_error_type['mesa'][mesa_id]
+        else 0
+        for e in encodings
+    ]
 
-substitutions_39 = [
-    percent_error_counts_per_error_type[39][e]['substitutions']
-    for e in encodings
-]
+    deletions = [
+        percent_error_counts_per_error_type['mesa'][mesa_id][e]['deletions']
+        if e in percent_error_counts_per_error_type['mesa'][mesa_id]
+        else 0
+        for e in encodings
+    ]
 
+    substitutions = [
+        percent_error_counts_per_error_type['mesa'][mesa_id][e]['substitutions']
+        if e in percent_error_counts_per_error_type['mesa'][mesa_id]
+        else 0
+        for e in encodings
+    ]
 
-fig, ax = plt.subplots(figsize=(14, 7))
+    ax.bar(x - width, insertions, width, label='Insertions', alpha=0.6, color='#FF6B6B')
+    ax.bar(x, deletions, width, label='Deletions', alpha=0.6, color='#4ECDC4')
+    ax.bar(x + width, substitutions, width, label='Substitutions', alpha=0.6, color='#FFE66D')
 
-ax.bar(
-    x - width,
-    insertions_39,
-    width,
-    label='Insertions'
-)
-
-ax.bar(
-    x,
-    deletions_39,
-    width,
-    label='Deletions'
-)
-
-ax.bar(
-    x + width,
-    substitutions_39,
-    width,
-    label='Substitutions'
-)
-
-ax.set_xlabel('Encoding Method')
-
-ax.set_ylabel(
-    'Errors / Total Sequenced bp (%)'
-)
-
-ax.set_title(
-    'Nanopore Sequencing Error Rates - ID 39'
-)
-
-ax.set_xticks(x)
-ax.set_xticklabels(
-    encodings,
-    rotation=45,
-    ha='right'
-)
-
-ax.legend()
+    ax.set_xlabel('Encoding', fontsize=9)
+    ax.set_ylabel('Error Rate (%)', fontsize=9)
+    ax.set_title(f'MESA ID {mesa_id}', fontsize=10, fontweight='bold')
+    ax.set_xticks(x)
+    ax.set_xticklabels(encodings, rotation=45, ha='right', fontsize=8)
+    ax.tick_params(axis='y', labelsize=8)
+    ax.legend(fontsize=8, loc='upper left', framealpha=0.6)
+    ax.grid(axis='y', alpha=0.3, linestyle='--')
+    ax.set_axisbelow(True)
 
 plt.tight_layout()
+plt.savefig('mesa_sequencing_error_rates.png', dpi=600, bbox_inches='tight')
+plt.savefig('mesa_sequencing_error_rates.pdf', dpi=600, bbox_inches='tight')
 plt.show()
 
-
-# ============================================================
-# Plot: Nanopore ID 40
-# ============================================================
-
-insertions_40 = [
-    percent_error_counts_per_error_type[40][e]['insertions']
-    for e in encodings
-]
-
-deletions_40 = [
-    percent_error_counts_per_error_type[40][e]['deletions']
-    for e in encodings
-]
-
-substitutions_40 = [
-    percent_error_counts_per_error_type[40][e]['substitutions']
-    for e in encodings
-]
-
-
-fig, ax = plt.subplots(figsize=(14, 7))
-
-ax.bar(
-    x - width,
-    insertions_40,
-    width,
-    label='Insertions'
-)
-
-ax.bar(
-    x,
-    deletions_40,
-    width,
-    label='Deletions'
-)
-
-ax.bar(
-    x + width,
-    substitutions_40,
-    width,
-    label='Substitutions'
-)
-
-ax.set_xlabel('Encoding Method')
-
-ax.set_ylabel(
-    'Errors / Total Sequenced bp (%)'
-)
-
-ax.set_title(
-    'Nanopore Sequencing Error Rates - ID 40'
-)
-
-ax.set_xticks(x)
-ax.set_xticklabels(
-    encodings,
-    rotation=45,
-    ha='right'
-)
-
-ax.legend()
-
-plt.tight_layout()
-plt.show()

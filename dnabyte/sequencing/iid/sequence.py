@@ -132,28 +132,31 @@ def attributes(params):
         inputparams=params
     )
     
-    # Substitution rate (default to total error rate if not specified)
+    # Distribute equally by default if individual rates not specified
+    third_of_rate = iid_error_rate / 3
+    
+    # Substitution rate (default to 1/3 of error rate if not specified)
     iid_substitution_rate = check_parameter(
         parameter="iid_substitution_rate",
-        default=iid_error_rate,
+        default=third_of_rate,
         min=0.0,
         max=1.0,
         inputparams=params
     )
     
-    # Insertion rate (default 0 if not specified)
+    # Insertion rate (default to 1/3 of error rate if not specified)
     iid_insertion_rate = check_parameter(
         parameter="iid_insertion_rate",
-        default=0.0,
+        default=third_of_rate,
         min=0.0,
         max=1.0,
         inputparams=params
     )
     
-    # Deletion rate (default 0 if not specified)
+    # Deletion rate (default to 1/3 of error rate if not specified)
     iid_deletion_rate = check_parameter(
         parameter="iid_deletion_rate",
-        default=0.0,
+        default=third_of_rate,
         min=0.0,
         max=1.0,
         inputparams=params
